@@ -16,4 +16,9 @@
 		<li>1.5</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">Ideology</li>
 	</v1.5>
+	<v1.7>
+		<li>/</li>
+		<li>Current</li>
+		<li IfModActive="Ludeon.RimWorld.Ideology">Ideology</li>
+	</v1.7>
 </loadFolders>

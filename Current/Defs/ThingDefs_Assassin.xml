@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ############################################################################### -->
+  <!-- #                              Altair                                         # -->
+  <!-- ############################################################################### -->
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>Levantine_Altair</defName>
+    <label>Levantine Assassin's Robes (Master)</label>
+    <description>A full-body garment crafted by the Brotherhood, it was created for all Master Assassins, but later become iconic for Altair.</description>
+    <graphicData>
+      <texPath>Assassins/Assassin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <techLevel>Medieval</techLevel>
+    <costStuffCount>140</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>28000</WorkToMake>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>16</Mass>
+      <StuffEffectMultiplierArmor>0.52</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>1.7</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>2.7</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>10</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+        <li>FullHead</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <wornGraphicPath>Assassins/Assassin</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Middle</li>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>AssassinsRim_DoNotSpawn</li>
+      </tags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+    </apparel>
+    <recipeMaker>
+      <recipeUsers>
+        <li>ElectricTailoringBench</li>
+        <li>HandTailoringBench</li>
+      </recipeUsers>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="AssassinsRim.Equipment.CompProperties_ApparelWithAttachedHeadgear">
+        <attachedHeadgearGraphicPath>Assassins/Assassin_Hood</attachedHeadgearGraphicPath>
+        <attachedHeadgearLabel>Levantine Assassin's Hood (Master)</attachedHeadgearLabel>
+        <toggleUiIconPath>Assassins/Assassin_Hood</toggleUiIconPath>
+      </li>
+      <li>
+				<compClass>AssassinsRim.Equipment.CompApparelIgnoreStuffColor</compClass>
+			</li>
+    </comps>
+  </ThingDef>
+
+
+  <!-- ############################################################################### -->
+  <!-- #                              LR ROBES                                       # -->
+  <!-- ############################################################################### -->
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>Levantine_LR</defName>
+    <label>Levantine Assassin's Robes</label>
+    <description>A full-body garment crafted by the Brotherhood, it was created for lower Ranking Assassins, Hood Included.</description>
+    <graphicData>
+      <texPath>Assassins/AssassinLR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <techLevel>Medieval</techLevel>
+    <costStuffCount>140</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>28000</WorkToMake>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>16</Mass>
+      <StuffEffectMultiplierArmor>0.52</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>1.7</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>2.7</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>10</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+        <li>FullHead</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <wornGraphicPath>Assassins/AssassinLR</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Middle</li>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>AssassinsRim_DoNotSpawn</li>
+      </tags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+    </apparel>
+    <recipeMaker>
+      <recipeUsers>
+        <li>ElectricTailoringBench</li>
+        <li>HandTailoringBench</li>
+      </recipeUsers>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+    </recipeMaker>
+    <comps>
+      <li Class="AssassinsRim.Equipment.CompProperties_ApparelWithAttachedHeadgear">
+        <attachedHeadgearGraphicPath>Assassins/AssassinLR_Hood</attachedHeadgearGraphicPath>
+        <attachedHeadgearLabel>Levantine Assassin's Hood</attachedHeadgearLabel>
+        <toggleUiIconPath>Assassins/AssassinLR_Hood</toggleUiIconPath>
+      </li>
+      <li>
+				<compClass>AssassinsRim.Equipment.CompApparelIgnoreStuffColor</compClass>
+			</li>
+    </comps>
+  </ThingDef>
+
+
+</Defs>
